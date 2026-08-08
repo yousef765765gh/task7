@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@theme {
+  --font-podcast: var(--font-podcast);
+  --font-open-sans: var(--font-open-sans);
+}
